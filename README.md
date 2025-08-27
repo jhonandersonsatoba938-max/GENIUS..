@@ -1,0 +1,2 @@
+# GENIUS..
+TRADING CON IA
